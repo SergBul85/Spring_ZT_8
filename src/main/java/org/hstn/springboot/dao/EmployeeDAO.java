@@ -9,9 +9,9 @@ import java.util.List;
 public interface EmployeeDAO {
     public List<Employee> getAllEmployees();
 
-//    public void saveEmployees(Employee employee);
-//
-//    public Employee getEmployee(int id);
-//
-//    void deleteEmployee(int id);
+    public void saveEmployees(Employee employee);
+
+    public Employee getEmployee(int id);
+
+    void deleteEmployee(int id);
 }
